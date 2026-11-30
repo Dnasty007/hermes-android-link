@@ -2,6 +2,8 @@
 
 Link Hermes to an Android phone over Wi-Fi. Hermes can text the people you name. The phone and the PC stay on the same Wi-Fi. USB is only the first connection, and again after the phone reboots.
 
+The USB plug-in and the Wi-Fi link are already in this folder. Copy the folder and run setup. That is the whole job.
+
 The program listens on `127.0.0.1` only. It does not open a port on the internet.
 
 ## What stays on your PC
@@ -83,3 +85,4 @@ People looking for this are usually trying to:
 - adb wifi hermes sms
 - link hermes to an android phone
 - hermes send a text over wifi
+- adb usb then wifi hermes

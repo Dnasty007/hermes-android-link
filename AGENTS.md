@@ -1,6 +1,6 @@
 # Setup for an AI
 
-You can set up Hermes Android Link. Run the program and do what it prints. Ask the user only when a line says NEED_USER.
+You can set up Hermes Android Link. The USB first connection and the Wi-Fi link are already written in this folder. Run the program and do what it prints. Ask the user only when a line says NEED_USER. Use these files as they are.
 
 ```text
 py -3 link.py setup
@@ -28,6 +28,7 @@ Read every line. The last line is READY or STOP.
 
 ## Never do this
 
+- Do not write a new phone bridge. Setup already moves the phone from USB to Wi-Fi.
 - Do not invent a phone number, a Wi-Fi address, or an SSH host.
 - Do not print `config.json`, `state/token`, or the token.
 - Do not put numbers, addresses, or the token in git. `config.json` and `state/` stay on the PC.
