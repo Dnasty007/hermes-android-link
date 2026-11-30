@@ -1,0 +1,7 @@
+{
+  "phone_wifi": "",
+  "listen": "127.0.0.1:8767",
+  "contacts": [],
+  "messaging_package": "com.google.android.apps.messaging",
+  "ssh_host": ""
+}
